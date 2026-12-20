@@ -49,7 +49,7 @@ Through this project, I practised using NumPy to manipulate numerical data, perf
 
 ## Project Notebook
 
-Open `Student_Performance_Analysis.ipynb` to view the complete code and analysis.
+Open `Student_performance_analysis.ipynb` to view the complete code and analysis.
 
 ---
 
